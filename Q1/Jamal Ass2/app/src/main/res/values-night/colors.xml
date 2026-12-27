@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ver_primary_dark">#0D1B2A</color>
+    <color name="ver_accent">#82B1FF</color>
+    <color name="ver_bg_screen">#121212</color>
+    <color name="ver_card_even">#1E242B</color>
+    <color name="ver_card_odd">#26303A</color>
+    <color name="ver_text_primary">#F7FAFC</color>
+    <color name="ver_text_secondary">#CBD5E0</color>
+    <color name="ver_header_text">#FFFFFF</color>
+</resources>

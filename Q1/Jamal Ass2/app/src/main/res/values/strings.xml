@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jamal</string>
+    <string name="ver_title">Android Versions</string>
+    <string name="ver_subtitle">Explore the history of Android releases</string>
+    <string name="ver_sort_name">Sort: A-Z</string>
+    <string name="ver_sort_version">Sort: Version ↓</string>
+</resources>

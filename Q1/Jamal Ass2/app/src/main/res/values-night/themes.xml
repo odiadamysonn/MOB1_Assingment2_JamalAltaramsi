@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AndroidVersions" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/ver_primary_dark</item>
+        <item name="colorSecondary">@color/ver_accent</item>
+    </style>
+</resources>
